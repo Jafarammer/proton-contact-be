@@ -1,0 +1,31 @@
+{
+  "name": "proton-contact-be",
+  "version": "1.0.0",
+  "description": "A Proton contact REST API built with Node.js, Express, Typescript and postgreSQL.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jafarammer/proton-contact-be.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Jafarammer/proton-contact-be/issues"
+  },
+  "homepage": "https://github.com/Jafarammer/proton-contact-be#readme",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.2",
+    "nodemon": "^3.1.10",
+    "tsx": "^4.23.5",
+    "typescript": "^7.0.2"
+  }
+}
