@@ -45,3 +45,5 @@ nodemon-debug.log
 # Optional cache
 .cache/
 .temp/
+
+/src/generated/prisma

@@ -19,12 +19,21 @@
   },
   "homepage": "https://github.com/Jafarammer/proton-contact-be#readme",
   "dependencies": {
-    "express": "^4.19.2"
+    "@apollo/server": "^5.5.1",
+    "@as-integrations/express5": "^1.1.2",
+    "@prisma/client": "^6.19.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "graphql": "^16.14.2",
+    "winston": "^3.19.0"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^26.1.2",
     "nodemon": "^3.1.10",
+    "prisma": "^6.19.0",
     "tsx": "^4.23.5",
     "typescript": "^7.0.2"
   }
